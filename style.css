@@ -1,0 +1,202 @@
+@font-face{
+	font-family: "Montserrat";
+	src: url("fonts/Montserrat-Black.ttf") format("opentype");
+	font-weight: 900;
+}
+
+@font-face{
+	font-family: "Montserrat";
+	src: url("fonts/Montserrat-Bold.ttf") format("opentype");
+	font-weight: 700;
+}
+
+@font-face{
+	font-family: "Montserrat";
+	src: url("fonts/Montserrat-Regular.ttf") format("opentype");
+	font-weight: 400;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+}
+html{
+    font-size:25px;
+}
+h1{
+    font-size:10rem;
+    line-height: 10rem;
+    font-weight: 900;
+
+}
+h2{
+    font-size:5rem;
+    line-height: 5rem;
+}
+h3{
+    font-size:3rem;
+    line-height: 3rem;
+}
+
+
+.header {
+    height: 90vh;
+    position: relative;
+}
+.headerconetnt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 90%;
+    
+}
+.headerconetnt:hover .headertop {
+    margin-bottom: 8rem;
+}
+.headertop {
+    text-align: center;
+     background-color: white;
+     position: relative;
+      z-index: 1;
+      height: 5rem;
+      overflow: hidden;
+      transition: 0.3s;
+}
+.headerbottom {
+    text-align: center;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+    height: 5rem;
+    overflow: hidden;
+}
+.headerback {
+    background-color: rgb(255, 255, 255);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    position: absolute;
+        top: 50%;
+    left: 50%;
+     transform: translate(-50%,-50%);
+     width: 100%;
+     transition: 0.4s;
+}
+.headerconetnt:hover .headerback {
+    background-color: black;
+}
+.headerbottom h1 {
+    color: #6A32E2;
+    position: relative;
+    bottom: 5rem;
+}
+.headertop h1 {
+    color: #F266CB;
+}
+
+
+
+
+section {
+    width: 1500px;
+    margin: auto;
+    padding: 100px 0;
+}
+.cardsfame {
+    display: flex;
+
+}
+
+.fame_hall_card-item:first-of-type {
+    background: linear-gradient(0deg, rgba(230, 120, 18, 0.49), rgba(230, 120, 18, 0.49)), url('img/back_to_the_future.png') center/cover no-repeat;
+}
+.fame_hall_card-item:nth-of-type(2){
+    background: linear-gradient(0deg, rgba(39, 177, 221, 0.54), rgba(39, 177, 221, 0.54)), url('img/forest_g.png') center/cover no-repeat;
+}
+.fame_hall_card-item:nth-of-type(3){
+    background: linear-gradient(0deg, rgba(69, 187, 131, 0.24), rgba(69, 187, 131, 0.24)), url('img/matrix.png') center/cover no-repeat;
+}
+.fame_hall_card-item:nth-of-type(4) {
+    background: linear-gradient(0deg, rgba(69, 104, 228, 0.53), rgba(69, 104, 228, 0.53)), url('img/star_wars.png') center/cover no-repeat;
+}
+.fame_hall_card-item:last-of-type {
+    background: linear-gradient(0deg, rgba(238, 184, 45, 0.59), rgba(238, 184, 45, 0.59)), url('img/lotr.png') center/cover no-repeat; 
+}
+.fame_hall_card-item {
+    height: 380px;
+    width: 20%;
+    transition: 0.4s;
+}
+.fame_hall_card-item:hover {
+    width: 45%;
+}
+.more {
+    text-decoration: none;
+    color: aqua;
+    display: block;
+    margin-left: auto;
+    width: fit-content;
+}
+
+
+.gallery {
+}
+.gallery-title {
+}
+.gallery-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+}
+.gallery-item {
+    position: relative;
+    width: 330px; height: 479px;
+    overflow: hidden;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+.gallery-img {
+}
+.content {
+
+    background-color: rgba(0, 0, 0, 0.616);
+    color: white;
+    height: 70%;
+    width: 100%;
+    text-align: center;
+    padding: 20px 10px;
+    position: absolute;
+    left: 0;
+    bottom: -70%;
+    transition: 0.7s;
+}
+.title {
+}
+.genre {
+}
+.buy_btn {
+    text-decoration: 0;
+    color: white;
+    background-color: #47B198;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+}
+q {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: block;
+    color: aquamarine;
+}
+.gallery-item:hover .content {
+    bottom: 0;
+}
+.gallery-item:hover {
+    transform: scale(0.95);
+}
